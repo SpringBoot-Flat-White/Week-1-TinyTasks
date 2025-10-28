@@ -1,0 +1,38 @@
+/* Additional styles for TinyTasks */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Smooth transitions */
+* {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Checkbox styling */
+input[type="checkbox"] {
+    cursor: pointer;
+}
+
+/* Button styles */
+button {
+    cursor: pointer;
+}
+
+/* Task item hover effect */
+.divide-y > div:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+}
