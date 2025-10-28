@@ -1,0 +1,6 @@
+/home/javaandspringboot/Documentos/code/Week-1-TinyTasks/src/main/java/com/example/TinyDesk/repository/TodoRepository.java
+/home/javaandspringboot/Documentos/code/Week-1-TinyTasks/src/main/java/com/example/TinyDesk/controller/TodoController.java
+/home/javaandspringboot/Documentos/code/Week-1-TinyTasks/src/main/java/com/example/TinyDesk/config/CorsConfig.java
+/home/javaandspringboot/Documentos/code/Week-1-TinyTasks/src/main/java/com/example/TinyDesk/model/Todo.java
+/home/javaandspringboot/Documentos/code/Week-1-TinyTasks/src/main/java/com/example/TinyDesk/service/TodoService.java
+/home/javaandspringboot/Documentos/code/Week-1-TinyTasks/src/main/java/com/example/TinyDesk/TinyTasksApplication.java

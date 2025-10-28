@@ -1,0 +1,6 @@
+com/example/TinyDesk/model/Todo.class
+com/example/TinyDesk/repository/TodoRepository.class
+com/example/TinyDesk/service/TodoService.class
+com/example/TinyDesk/controller/TodoController.class
+com/example/TinyDesk/TinyTasksApplication.class
+com/example/TinyDesk/config/CorsConfig.class
